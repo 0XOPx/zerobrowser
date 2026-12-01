@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:;">
+  <title>Zero Browser</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">0</span><span>Zero</span></div>
+    <div class="horizontal-tabs" id="horizontalTabs"></div>
+    <button class="new-tab top-new-tab" id="newTab" aria-label="New tab">+</button>
+    <div class="window-actions"><span class="window-title">ZERO BROWSER</span></div>
+  </header>
+  <div class="toolbar">
+    <div class="navigation">
+      <button id="back" class="tool-button" title="Back">‹</button>
+      <button id="forward" class="tool-button" title="Forward">›</button>
+      <button id="reload" class="tool-button" title="Reload">↻</button>
+      <button id="home" class="tool-button" title="Home">⌂</button>
+    </div>
+    <form id="addressForm" class="address-form">
+      <span class="address-icon">⌕</span>
+      <input id="address" autocomplete="off" spellcheck="false" placeholder="Search or enter address">
+      <button class="address-go" type="submit">Go</button>
+    </form>
+    <button id="bookmark" class="tool-button bookmark-button" title="Bookmark this page">☆</button>
+    <button id="menu" class="tool-button menu-button" title="Browser menu">⋯</button>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-heading"><span>WORKSPACE</span><button id="sidebarNew" title="New tab">+</button></div>
+    <div id="verticalTabs" class="vertical-tabs"></div>
+    <div class="sidebar-bottom">
+      <button id="bookmarksButton"><span>☆</span> Bookmarks</button>
+      <button id="historyButton"><span>◷</span> History</button>
+      <div class="sidebar-version">ZERO BROWSER <span>1.0.0</span></div>
+    </div>
+  </aside>
+  <main id="homePage" class="home-page">
+    <div class="home-content">
+      <div class="home-logo">0</div>
+      <div class="home-title">Zero<span>.</span></div>
+      <p class="home-subtitle">A cleaner space for the web.</p>
+      <form id="homeSearch" class="home-search">
+        <span>⌕</span>
+        <input id="homeInput" placeholder="Search the web or enter a URL" autocomplete="off">
+        <button type="submit">→</button>
+      </form>
+      <div class="quick-links">
+        <button data-url="https://github.com">GitHub</button>
+        <button data-url="https://www.youtube.com">YouTube</button>
+        <button data-url="https://duckduckgo.com">DuckDuckGo</button>
+      </div>
+      <div class="home-footer">BUILT FOR FOCUS <span>•</span> POWERED BY CHROMIUM</div>
+    </div>
+  </main>
+  <section id="panel" class="panel hidden">
+    <div class="panel-header"><h2 id="panelTitle">Bookmarks</h2><button id="panelClose">×</button></div>
+    <div id="panelContent"></div>
+  </section>
+  <script src="renderer.js"></script>
+</body>
+</html>
