@@ -1,5 +1,6 @@
 const { app, BrowserWindow, WebContentsView, ipcMain, session, shell } = require("electron");
 const path = require("node:path");
+const { normalizeAddress } = require("./browser-utils");
 
 let window;
 let tabs = [];
