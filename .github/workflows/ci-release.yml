@@ -41,9 +41,6 @@ jobs:
           - platform: windows
             os: windows-latest
             command: npm run build -- --win nsis --publish never
-          - platform: macos
-            os: macos-latest
-            command: npm run build -- --mac dmg --publish never
           - platform: linux
             os: ubuntu-latest
             command: npm run build -- --linux AppImage deb --publish never
