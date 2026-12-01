@@ -2,6 +2,10 @@
   "name": "zero-browser",
   "version": "1.0.0",
   "description": "A dark Chromium browser with horizontal and vertical tabs.",
+  "author": {
+    "name": "OXOP",
+    "email": "oxopreal@proton.me"
+  },
   "main": "main.js",
   "scripts": {
     "start": "electron .",
